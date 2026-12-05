@@ -956,6 +956,14 @@ img {
 .social-group + .social-group {
   margin-top: 18px;
 }
+.group-logo {
+  display: block;
+  width: 120px;
+  height: 120px;
+  margin: 0 0 10px;
+  border: 4px ridge #999;
+  background: #000;
+}
 .social-btn {
   display: flex;
   flex-direction: column;

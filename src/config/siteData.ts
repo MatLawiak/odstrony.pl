@@ -131,7 +131,7 @@ export type Social = {
 };
 
 /** Grupy przycisków w sekcji SOCIAL (nagłówek + opcjonalny podpis). */
-export const socialGroups: Array<{ title: string; note?: string; links: Social[] }> = [
+export const socialGroups: Array<{ title: string; note?: string; logo?: string; links: Social[] }> = [
   {
     title: "SMOKY SPACE",
     note: "Kanał na YouTube, na którym wydajemy numery.",
@@ -151,6 +151,15 @@ export const socialGroups: Array<{ title: string; note?: string; links: Social[]
     links: [
       { name: "Instagram", handle: "@dezzi.adventures", url: "https://www.instagram.com/dezzi.adventures", color: "#4de8ff", icon: "instagram" },
       { name: "YouTube", handle: "@dezzi.adventures", url: "https://www.youtube.com/@dezzi.adventures", color: "#37f06a", icon: "youtube" },
+    ],
+  },
+  {
+    title: "LEOBORO",
+    note: "Nasz nadworny kamerzysta i video operator. Kręci i montuje nasze klipy.",
+    logo: "./assets/logos/boro.webp",
+    links: [
+      { name: "Instagram", handle: "@boroedit", url: "https://www.instagram.com/boroedit", color: "#c0c0c0", icon: "instagram" },
+      { name: "YouTube", handle: "@boro_edit", url: "https://www.youtube.com/@boro_edit", color: "#d8b4ff", icon: "youtube" },
     ],
   },
 ];

@@ -215,6 +215,7 @@ export function SocialSection({ active }: { active: boolean }) {
       {socialGroups.map((grp) => (
         <div className="social-group" key={grp.title}>
           <h3 className="h-pixel">{grp.title}</h3>
+          {grp.logo && <img className="group-logo" src={grp.logo} alt={`Logo ${grp.title}`} width={150} height={150} loading="lazy" />}
           {grp.note && <p>{grp.note}</p>}
           <ul className="socials">
             {grp.links.map((s) => (
