@@ -174,7 +174,7 @@ export const owner = {
   nip: "[NIP]",
   regon: "[REGON]",
   email: "[E-MAIL DO SPRAW DANYCH OSOBOWYCH]",
-  hosting: "Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA)",
+  hosting: "Vercel Inc. (USA)",
   domain: "www.oddstrony.pl",
   updated: "[DATA AKTUALIZACJI, np. 05.12.2026]",
 };
