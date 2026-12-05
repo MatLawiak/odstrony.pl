@@ -113,7 +113,7 @@ export const gigs: Gig[] = [
 export const booking = {
   heading: "BOOKING",
   text: "Koncerty, festiwale, wywiady i współprace. Odpisujemy zwykle w ciągu 48 godzin.",
-  email: "booking@[TWOJA-DOMENA].pl", // TODO: docelowy adres bookingowy
+  email: "kontakt@oddstrony.pl",
   phone: "", // opcjonalnie, np. "+48 600 000 000"; puste = ukryte
   /** Materiały dla organizatora (rider, zdjęcia, logo). Puste = ukryte. */
   presskitUrl: "", // TODO: link do folderu z EPK (np. Dysk Google)
@@ -173,7 +173,7 @@ export const owner = {
   address: "[ULICA I NUMER], [KOD POCZTOWY] [MIASTO]",
   nip: "[NIP]",
   regon: "[REGON]",
-  email: "[E-MAIL DO SPRAW DANYCH OSOBOWYCH]",
+  email: "kontakt@oddstrony.pl",
   hosting: "Vercel Inc. (USA)",
   domain: "www.oddstrony.pl",
   updated: "[DATA AKTUALIZACJI, np. 05.12.2026]",
