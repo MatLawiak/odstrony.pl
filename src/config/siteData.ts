@@ -155,7 +155,7 @@ export const socialGroups: Array<{ title: string; note?: string; logo?: string; 
   },
   {
     title: "LEOBORO",
-    note: "Nasz nadworny kamerzysta i video operator. Kręci i montuje nasze klipy.",
+    note: "Nasz kamerzysta i video operator. Kręci i montuje nasze klipy.",
     logo: "./assets/logos/boro.webp",
     links: [
       { name: "Instagram", handle: "@boroedit", url: "https://www.instagram.com/boroedit", color: "#c0c0c0", icon: "instagram" },
