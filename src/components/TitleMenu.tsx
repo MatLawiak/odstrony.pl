@@ -50,8 +50,11 @@ export function TitleMenu({ active, onHover, onSelect }: Props) {
       </figure>
       <figure className="hero hero-dezzi">
         <span className="hero-label cyan">DEZZI</span>
-        <img src="./assets/sprites/dezzi.webp" alt="Dezzi: pikselowa postać z gry" width={106} height={342} />
-        <img className="hero-guitar" src="./assets/sprites/guitar.webp" alt="" aria-hidden />
+        <span className="hero-body">
+          <img src="./assets/sprites/dezzi.webp" alt="Dezzi: pikselowa postać z gry" width={106} height={342} />
+          {/* Proporcje jak w grze (constants.ts → GUITAR): 146×190 na postaci 106×342, 68 px od czubka głowy */}
+          <img className="hero-guitar" src="./assets/sprites/guitar.webp" alt="" aria-hidden />
+        </span>
       </figure>
 
       <nav className="title-menu" aria-label="Menu główne">
