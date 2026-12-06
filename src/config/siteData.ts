@@ -108,7 +108,7 @@ export type Gig = {
 // TODO: podmień na prawdziwe daty. Statusy: BILETY, WKRÓTCE, WYPRZEDANE, ZAGRANE, ZGŁOSZENIE.
 export const gigs: Gig[] = [
   { date: "TBA", city: "Poznań", venue: "Klub Filter", status: "WKRÓTCE" },
-  { date: "2027", city: "Poznań", venue: "My Name Is Poznań (festiwal)", status: "ZGŁOSZENIE" },
+  { date: "2027", city: "Poznań", venue: "My Name Is Poznań", status: "ZGŁOSZENIE" },
 ];
 
 export const booking = {
