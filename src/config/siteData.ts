@@ -17,7 +17,7 @@ export const site = {
   tagline: "DO TRUMNY GWÓŹDŹ",
   /** Napis przewijany w pasku nad monitorem (styl <marquee> z 1996). */
   marquee: [
-    "NOWY KLIP „DO TRUMNY GWÓŹDŹ” JUŻ W SIECI",
+    "NOWY KLIP „INACZEJ MIAŁOBY BYĆ” JUŻ W SIECI",
     "ZAGRAJ W GRĘ I POKONAJ SPACE BABOONA",
     "BOOKING 2027 OTWARTY",
     "POZNAŃ · KLUB FILTER",
@@ -68,12 +68,13 @@ export type Video = {
 };
 
 export const videos: Video[] = [
+  // Od najnowszego: Inaczej miałoby być → Od Dvpy Strony → Do trumny gwóźdź (najstarszy)
   {
-    title: "Do trumny gwóźdź",
-    year: "2026",
-    note: "Klip-gra w stylu Atari. Kosmiczne małpy, płonące palmy i boss SPACE BABOON.",
-    youtubeId: "ftIdOCm155I",
-    thumb: "./assets/covers/do-trumny-gwozdz.webp",
+    title: "Inaczej miałoby być",
+    year: "2026", // TODO: sprawdź rok wydania
+    note: "Wydane na kanale Smoky Space.", // TODO: krótki opis klipu
+    youtubeId: "dntmfiujPzQ",
+    thumb: "./assets/covers/inaczej-mialoby-byc.webp",
     badge: "NOWOŚĆ!",
   },
   {
@@ -84,13 +85,13 @@ export const videos: Video[] = [
     thumb: "./assets/covers/od-dvpy-strony.webp",
   },
   {
-    title: "Inaczej miałoby być",
-    year: "2026", // TODO: sprawdź rok wydania
-    note: "Wydane na kanale Smoky Space.", // TODO: krótki opis klipu
-    youtubeId: "dntmfiujPzQ",
-    thumb: "./assets/covers/inaczej-mialoby-byc.webp",
+    title: "Do trumny gwóźdź",
+    year: "2026",
+    note: "Klip-gra w stylu Atari. Kosmiczne małpy, płonące palmy i boss SPACE BABOON.",
+    youtubeId: "ftIdOCm155I",
+    thumb: "./assets/covers/do-trumny-gwozdz.webp",
   },
-  // Kolejny klip: skopiuj obiekt powyżej i uzupełnij pola.
+  // Nowy klip: dopisz obiekt NA POCZĄTKU listy i przenieś do niego badge "NOWOŚĆ!".
 ];
 
 /* ── Koncerty ───────────────────────────────────────────────────────────── */
