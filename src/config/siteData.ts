@@ -72,7 +72,7 @@ export const videos: Video[] = [
     title: "Do trumny gwóźdź",
     year: "2026",
     note: "Klip-gra w stylu Atari. Kosmiczne małpy, płonące palmy i boss SPACE BABOON.",
-    youtubeId: "iKZE9LLxcjs",
+    youtubeId: "ftIdOCm155I",
     thumb: "./assets/covers/do-trumny-gwozdz.webp",
     badge: "NOWOŚĆ!",
   },
@@ -80,7 +80,7 @@ export const videos: Video[] = [
     title: "Od Dvpy Strony (Real Edit)",
     year: "2026",
     note: "Nagrane na zajawce w poznańskim Filtrze. Schody, fiolet, kosmita i gramofon na taśmie VHS.",
-    youtubeId: "ftIdOCm155I",
+    youtubeId: "iKZE9LLxcjs",
     thumb: "./assets/covers/od-dvpy-strony.webp",
   },
   {
