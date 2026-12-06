@@ -41,7 +41,7 @@ export const bio = {
   // │ ze zgłoszenia na festiwal (zachowaj tablicę: jeden string = akapit).   │
   // └───────────────────────────────────────────────────────────────────────┘
   festivalPitch: [
-    "Pale Dread X Dezzi to poznański duet z pogranicza muzyki instrumentalnej i elektronicznej, w którym eksperyment bierze górę nad prostymi schematami. Punktem wyjścia do wspólnego grania jest improwizacja. W ich muzyce jest miejsce i na pulsujący acid house z funkowym pazurem, i na psychodeliczny trip-hop przełamany nietypowymi partiami gitar o syntezatorowym vibe’ie. Duet nieustannie miesza gatunki, zamieniając nadmiar pomysłów w unikalną, nieprzewidywalną formę.",
+    "Pale Dread X Dezzi to poznański duet z pogranicza muzyki instrumentalnej i elektronicznej, w którym eksperyment bierze górę nad prostymi schematami. Punktem wyjścia do wspólnego grania jest improwizacja. W ich muzyce jest miejsce i na pulsujący acid house z funkowym pazurem, i na crunkowy groove, i na psychodeliczny trip-hop przełamany nietypowymi partiami gitar o syntezatorowym vibe’ie. Duet nieustannie miesza gatunki, zamieniając nadmiar pomysłów w unikalną, nieprzewidywalną formę.",
     "Za sterami tego projektu stoją dwie skrajne muzyczne historie. Dezzi swoje doświadczenie szlifował na rave’owych parkietach i scenach, gdzie serwował futurystyczne, rockowe brzmienie. Wraz z kolektywem Smoky Space organizował imprezy w Domu Technika i w Schronie, na których sam też grał sety. Pale Dread wywodzi się ze świata bitew freestyle’owych, lokalnych jam sessions oraz sceny nu-metalowej. Poznali się podczas jednej z imprez freestyle’owych w 3eciej Stronie Baru.",
     "Na scenie nic nie leci z laptopa. Bity i sample duet odpala na żywo z Maschine+, do tego dochodzą syntezatory i gitara.",
     "Klip „Do trumny gwóźdź” to gra w stylu Atari: postacie strzelają w kosmiczne małpy, a w solówce gitarowej walczą z bossem. „Od Dvpy strony” powstało na zajawce w poznańskim Filtrze. Tę miejscówkę polecamy każdemu, kto szuka muzycznych przygód.",
@@ -49,7 +49,7 @@ export const bio = {
   facts: [
     ["MIASTO", "Poznań"],
     ["SKŁAD", "Pale Dread, Dezzi"],
-    ["GATUNEK", "acid house / trip-hop / elektronika z gitarą"],
+    ["GATUNEK", "acid house / crunk / trip-hop / elektronika z gitarą"],
     ["NA ŻYWO", "Maschine+, syntezatory, gitara"],
   ] as Array<[string, string]>,
 };
